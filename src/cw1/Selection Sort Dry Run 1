@@ -1,0 +1,26 @@
+Selection Sort Dry Run:
+
+Array = {29, 10, 14, 37, 13}
+ 
+Pass 1:
+Assumed minimum = 29 at index 0
+ 
+Comparing 29 and 10 → New minimum? Yes
+Comparing 10 and 14 → New minimum? No
+Comparing 10 and 37 → New minimum? No
+Comparing 10 and 13 → New minimum? No
+ 
+Final minimum = 10 at index 1
+Swap? Yes
+Array after Pass 1 = {10, 29, 14, 37, 13}
+ 
+Pass 2:
+Assumed minimum = 29 at index 1
+ 
+Comparing 29 and 14 → New minimum? Yes
+Comparing 14 and 37 → New minimum? No
+Comparing 14 and 13 → New minimum? Yes
+ 
+Final minimum = 13 at index 4
+Swap? Yes
+Array after Pass 2 = {10, 13, 14, 37, 29}

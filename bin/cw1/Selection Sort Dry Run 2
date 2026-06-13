@@ -1,0 +1,18 @@
+Selection Sort Dry Run:
+
+Array = {29, 10, 14, 37, 13}
+
+Q1) How many total passes?
+There would be 4 total passes
+
+Q2) Which element settled first?
+10 settled first at index 0
+
+Q3) How many total swaps?
+There would be 3 total swaps
+
+Q4) Final sorted array?
+{10, 13, 14, 29, 37}
+
+Q5) Was there any pass with no swap needed?
+Yes, Pass 3 did not need any swaps

@@ -1,0 +1,22 @@
+Selection Sort Dry Run:
+
+Array 1 = {10, 13, 14, 29, 37}
+Already sorted!
+ 
+Array 2 = {37, 29, 14, 13, 10}
+Reverse sorted!
+
+Q1) Array 1 mein total swaps?
+0 swaps needed in Array 1
+
+Q2) Array 2 mein total swaps?
+2 swaps needed in Array 2
+
+Q3) Selection Sort ka Best Case?
+Array 1 (already sorted array)
+
+Q4) Selection Sort ka Worst Case?
+Array 2(not worst but worse than Array 1)
+
+Q5) Bubble Sort vs Selection Sort - which is better and why?
+Ans- Both have the same time complexity O(n^2). But Selection is better because it uses less swaps.
